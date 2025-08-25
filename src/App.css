@@ -1,38 +1,77 @@
-.App {
+
+.page-wrap { padding: 24px; }
+
+
+.navbar .nav-link:hover { text-decoration: underline; }
+
+
+.home-hero {
+  background: linear-gradient(180deg, #f7f9ff 0%, #fff 60%);
+  padding: 36px 0 10px;
+}
+.hero h1 { font-weight: 700; margin-bottom: 8px; }
+.hero .lead { color: #444; }
+
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 20px 0 28px;
+}
+.stat-card {
+  background: #fff;
+  border: 1px solid #eaeaea;
+  padding: 16px;
+  border-radius: 12px;
   text-align: center;
+  box-shadow: 0 0 0 rgba(0,0,0,0);
+}
+.stat-card h3 { margin: 0; font-weight: 700; }
+
+
+.card-hover { transition: transform .12s ease, box-shadow .12s ease; }
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(0,0,0,.08);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+
+.calendar-wrapper { background: #fff; border: 1px solid #eaeaea; border-radius: 12px; padding: 16px; }
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+.cal-head { margin-bottom: 8px; }
+.cal-head-cell {
+  text-align: center;
+  font-weight: 600;
+  color: #666;
+}
+.cal-cell {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  min-height: 64px;
+  background: #fafafa;
+  position: relative;
+  display: flex; align-items: flex-start; justify-content: flex-end;
+  padding: 6px;
+}
+.cal-cell.event-day { background: #e31b1b; color: #fff; border-color: #d10d0d; }
+.cal-day { font-size: 12px; font-weight: 700; }
+
+
+.page-header {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px;
+}
+.filters { display: flex; gap: 10px; width: 420px; max-width: 100%; }
+
+.form-card {
+  background: #fff;
+  border: 1px solid #eaeaea;
+  border-radius: 12px;
+  padding: 18px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}

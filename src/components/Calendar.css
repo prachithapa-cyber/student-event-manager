@@ -1,0 +1,19 @@
+.calendar-container {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.calendar-day {
+  padding: 15px;
+  background: #f0f0f0;
+  text-align: center;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.calendar-day.event-day {
+  background: red;
+  color: white;
+}
